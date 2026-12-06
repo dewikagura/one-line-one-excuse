@@ -1,8 +1,8 @@
 # One Line, One Excuse
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-One%20Line%2C%20One%20Excuse-blue)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000)
-[![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![make.fun · u-gendhis-one-line-one-excuse-cf344000](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![rank](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/dewikagura/one-line-one-excuse/rank.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
+[![reward](https://make.fun/badge/u-gendhis-one-line-one-excuse-cf344000/dewikagura/one-line-one-excuse/reward.svg)](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000?utm_source=github&utm_medium=readme&utm_campaign=u-gendhis-one-line-one-excuse-cf344000)
 
 Entry for the [One Line, One Excuse](https://make.fun/bounty/u-gendhis-one-line-one-excuse-cf344000) bounty on [make.fun](https://make.fun/): one funny sentence, at most 200 characters, excusing a game studio delaying its biggest game yet again.
 
