@@ -32,10 +32,23 @@ TURN = "and frankly, we've sent it back to find out what it's hiding."
 ENTRY = SETUP + DETAIL + TURN
 
 
+def validate(entry: str) -> None:
+    """Enforce the bounty gate before writing: exactly one line,
+    1-200 characters, no trailing newline in the entry itself."""
+    if not 1 <= len(entry) <= 200:
+        raise ValueError(f"entry must be 1-200 chars, got {len(entry)}")
+    if "\n" in entry or "\r" in entry:
+        raise ValueError("entry must be exactly one line")
+
+
 def main() -> None:
+    validate(ENTRY)
     os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    # Write atomically: a crashed run must never leave a partial entry.
+    tmp_path = "/output/.entry.txt.tmp"
+    with open(tmp_path, "w", encoding="utf-8") as f:
         f.write(ENTRY)
+    os.replace(tmp_path, "/output/entry.txt")
 
 
 if __name__ == "__main__":
